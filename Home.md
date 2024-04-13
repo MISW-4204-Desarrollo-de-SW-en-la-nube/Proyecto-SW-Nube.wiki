@@ -12,7 +12,7 @@
 ## Entrega 1
  - [Backend Rest + Procesamiento Asíncrono](./back-entrega-1)
 
- - [Ánálisis de Capacidad](./analisis-entrega-1)
+ - [Análisis de Capacidad](./analisis-entrega-1)
 
 ---
 ## Entrega 2
