@@ -1,13 +1,17 @@
 # BACKEND REST + PROCESAMIENTO ASÍNCRONO
 ## APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
 
+La siguiente página tiene como objetivo explicar el desarrollo de una aplicativo web que involucra el uso de servidores web y procesos Batch de acuerdo a lo descrito en el documento de clase. Así mismo se realiza la verificación funcional de los requerimientos solicitados para la aplicación y sus insumos.
 
-## Verificación Funcional de requerimientos de la aplicación
+
+## 1. Verificación Funcional
 
 En el siguiente video se encuentra documentada y verificada los requisitos funcionales solicitados para este proyecto
 
 
-## Documentación en Postman 
+
+---
+## 2. Documentación en Postman 
 
 La documentación del api se encuentra publicada en Postam, en el siguiente [Link](https://documenter.getpostman.com/view/10832015/2sA3Bj7DMh)
 
@@ -18,5 +22,12 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 <br>
 
 
-- Documento de la arquitectura 
-- Consideraciones de escalamiento:
+
+---
+## 3. Documentación Arquitectura
+
+
+
+---
+## 4. Consideraciones de escalamiento
+
