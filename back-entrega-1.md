@@ -24,7 +24,7 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 
 
 ---
-## 3. Documentación Arquitectura
+## 3. Arquitectura de la aplicación
 
 
 
