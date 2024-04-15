@@ -30,12 +30,14 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 
 
 **Diagrama de contexto**
+
 El modelo a continuación muestra la vista de contexto de la aplicación. Se define que el sistema contará con dos usuarios como lo pueden ser el piloto que carga los videos o el visitante que tiene la capacidad para verlos. De igual manera vemos el componente de base de datos que interactúa con el sistema para la carga de los videos.
 
 ![Nube-ArqDiagrams-Contexto drawio](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142272766/3bde5f84-5c8a-40a6-8f5d-6dbd429ccb23)
 
 
 **Diagrama de componentes**
+
 El modelo enseña los componentes principales en la aplicación. Se cuenta con dos servicios principales, el primero es el Servicio de gestión de videos que encapsula los componentes que permiten la autenticación de los usuarios en el sistema y también los servicios que estos usuarios pueden consumir. En el diagrama se muestra además que la aplicación cuenta con un componente de autorización, que validará el token obtenido para el usuario al momento de hacer el login y con base en eso permitirá el acceso a los servicios o no. Por otra parte contamos con un servicio encargado para el procesamiento del video, que cuenta con un componente para gestionar las tareas que hayan sido enviadas por el proceso asíncrono, para posteriormente ejecutar el programa que realiza el procesamiento de cada video.
 
 ![Nube-ArqDiagrams-Componentes drawio](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142272766/256d61f7-3cc6-48b9-9e10-03790d555e6b)
