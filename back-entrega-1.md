@@ -26,7 +26,18 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 ---
 ## 3. Arquitectura de la aplicación
 
+**Diagrama de contexto**
 
+![Nube-ArqDiagrams-Contexto drawio](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142272766/3bde5f84-5c8a-40a6-8f5d-6dbd429ccb23)
+
+
+**Diagrama de componentes**
+
+![Nube-ArqDiagrams-Componentes drawio](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142272766/256d61f7-3cc6-48b9-9e10-03790d555e6b)
+
+**Diagrama de información**
+
+![Nube-ArqDiagrams-Información drawio](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142272766/4e8fbf30-1aba-4e43-aaff-6fc717ee7ad9)
 
 ---
 ## 4. Consideraciones de escalamiento
