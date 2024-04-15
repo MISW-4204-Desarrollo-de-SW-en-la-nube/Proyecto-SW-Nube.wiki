@@ -31,3 +31,34 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 ---
 ## 4. Consideraciones de escalamiento
 
+Para mejorar la disponibilidad de la aplicación en la nube y facilitar su escalabilidad, se tienen en cuenta una serie de consideraciones y/o mejoras. A continuación, se listan estas consideraciones para implementar:
+
+### 1. **Arquitectura basada en microservicios**:
+Reestructurar la aplicación en una arquitectura de microservicios para dividir las funcionalidad en componentes independientes y autónomos, entre la gestión de usuarios y tareas (videos),icroservicio puede ser escalado de manera individual según la demanda.
+
+### 2. **Balanceo de carga**:
+Implementar un balanceador de carga permite distribuir el tráfico de manera equitativa entre múltiples instancias de la aplicación, mejorando así la disponibilidad y la capacidad de respuesta. 
+
+### 3. **Auto-escalado automático**:
+Configurar políticas de auto-escalado automático permite que la infraestructura de la aplicación se ajuste dinámicamente según la carga de trabajo.
+
+### 4. **Uso de servicios de almacenamiento:**
+Incorporar servicios de almacenamiento como Amazon S3 para almacenar los datos multimedia (videos), lo que permite gestionar volúmenes de datos de manera eficiente y escalable, además de tener la información centralizada y poderla distribuir mas fácilmente.
+
+### 5. **Implementación de funciones sin servidor (serverless)**:
+Utilizar servicios basados en funciones sin servidor, como AWS Lambda, para ejecutar la tareas asíncronas de procesamiento de datos (conversión de video). Esto reduce la carga en los micro-servicios principales de la aplicación
+
+### 6. **Distribución de contenido (CDN)**:
+Disponibilizar el contenido estático (videos), a través de una red de distribución de contenido (CDN) para mejorar la velocidad de entrega de los recursos a los usuarios correspondientes
+
+### 7. **Implementación de bases de datos multi-zona**:
+Configurar bases de datos multi-zona para la consulta y escritura de datos, lo que proporciona redundancia y alta disponibilidad al replicar los datos en múltiples zonas de disponibilidad dentro de una región de nube.
+
+### 8. **Control de acceso y límites de solicitudes**:
+Implementar políticas de control de acceso y límites de solicitudes por minuto para gestionar el tráfico de usuarios concurrentes y evitar la sobrecarga del sistema.
+
+### 9. **Implementación de mecanismos de caché**: 
+Utilizar sistemas de caché, como Amazon Elasti-Cache, para almacenar en caché datos frecuentemente solicitados y reducir la carga en la capa de base de datos que solo corresponda a respuestas de tipo JSON. Esto mejora la velocidad de respuesta y reduce la latencia para los usuarios finales.
+
+### 10. **Migración de Celery a una solución de cola SaaS**: 
+Planificar y ejecutar la migración de Celery a una solución de cola de mensajes más robusta y altamente disponible  diseñados específicamente para manejar grandes volúmenes de trabajo, para minimizar el impacto en la aplicación frente a la latencia, disponibilidad del servicio y manejo a errores para los usuarios finales en alta concurrencia. 
