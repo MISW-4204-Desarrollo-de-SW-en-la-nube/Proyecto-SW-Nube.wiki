@@ -28,7 +28,7 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 ---
 ## 3. Arquitectura de la aplicación
 
-[E1- Arquitectura de la aplicación.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/14973840/E1-.Arquitectura.de.la.aplicacion.pdf)
+La arquitectura puede encontrarse en el siguiente link: [E1- Arquitectura de la aplicación.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/14973840/E1-.Arquitectura.de.la.aplicacion.pdf)
 
 
 ---
