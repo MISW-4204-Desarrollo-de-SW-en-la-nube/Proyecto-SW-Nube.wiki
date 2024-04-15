@@ -17,7 +17,9 @@ La documentación del api se encuentra publicada en Postam, en el siguiente [Lin
 
 <br>
 <div align="center">
+<a href="https://documenter.getpostman.com/view/10832015/2sA3Bj7DMh" target="_blank">
   <img src="https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/f345f76e-cca0-452e-8597-10cbb3a88443" alt="diagrama" width="80%"/>
+</a>
 </div>
 <br>
 
