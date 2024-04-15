@@ -8,7 +8,7 @@ La siguiente página tiene como objetivo explicar el desarrollo de una aplicativ
 
 En el siguiente video se encuentra documentada y verificada los requisitos funcionales solicitados para este proyecto
 
-
+[Link al video](https://youtu.be/Iig1yLgs3pc)
 
 ---
 ## 2. Documentación en Postman 
