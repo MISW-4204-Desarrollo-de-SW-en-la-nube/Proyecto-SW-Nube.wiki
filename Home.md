@@ -17,7 +17,7 @@
 ---
 ## Entrega 2
 
-- [Migración a la nube](./Entrega-2-‐-Migración-a-la-nube)
+- [Migración de una aplicación web a la nube Pública](./Entrega-2-‐-Migración-a-la-nube)
 
 - [Análisis de Capacidad II](./Análisis-de-Capacidad-‐-Entrega-II)
 
