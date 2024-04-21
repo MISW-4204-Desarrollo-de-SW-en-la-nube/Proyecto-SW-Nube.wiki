@@ -5,3 +5,8 @@ En la siguiente carpeta podrá ver las subcarpetas correspondientes a cada itera
 
 ## Video explicativo acerca del setup de pruebas
 [Video explicativo pruebas jMeter](https://www.youtube.com/watch?v=fYdrkSe0guU)
+
+## Análisis de Capacidad - Pruebas JMeter
+
+[E2-Análisis de capacidad.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15055135/E2-Analisis.de.capacidad.1.pdf)
+
