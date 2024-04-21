@@ -17,6 +17,10 @@
 ---
 ## Entrega 2
 
+- [Migración a la nube](./back-entrega-2)
+
+- [Análisis de Capacidad II](./analisis-entrega-2)
+
 ---
 ## Entrega 3
 
