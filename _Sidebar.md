@@ -7,6 +7,9 @@
 
 ## **Semana 2**
 
+ - [Arquitectura de la aplicación en la nube](./Entrega-2-‐-Migración-a-la-nube)
+
+
 ## **Semana 3**
 
 ## **Semana 4**
