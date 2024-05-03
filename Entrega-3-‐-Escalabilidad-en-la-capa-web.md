@@ -5,9 +5,9 @@ La siguiente página tiene como objetivo explicar la implementación de una apli
 
 1. Video Explicativo del despliegue en GCP
 
-[Explicación de la implementación en GCP](https://www.youtube.com/watch?v=VKx0j6s6sR0&t=2s)
+[Explicación de la implementación en GCP - Entrega 3](https://www.youtube.com/watch?v=VKx0j6s6sR0&t=2s)
   
-[![](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/a2f945a5-4872-4d13-851e-0900648186ac)](https://www.youtube.com/watch?v=VKx0j6s6sR0&t=2s)
+[![](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/a02d182c-057d-49ec-9ace-81316f85983a)](https://www.youtube.com/watch?v=VKx0j6s6sR0&t=2s)
 
 
 2. Despliegue de Infra sobre GCP
