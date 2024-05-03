@@ -10,6 +10,7 @@
 | Nicolás Potier Anzola             | n.potier@uniandes.edu.co          |
 
 ## Entrega 1
+
  - [Backend Rest + Procesamiento Asíncrono](./back-entrega-1)
 
  - [Análisis de Capacidad](./analisis-entrega-1)
