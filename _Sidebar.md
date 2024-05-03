@@ -7,8 +7,8 @@
 
 ## **Entrega 2**
 
- - [Arquitectura de la aplicación en la nube](./Entrega-2-‐-Migración-a-la-nube)
- - [Análisis de Capacidad](./Análisis-de-Capacidad-‐-Entrega-II)
+ - [Migración de una aplicación web a la nube Pública](./Entrega-2-‐-Migración-a-la-nube)
+ - [Análisis de Capacidad II](./Análisis-de-Capacidad-‐-Entrega-II)
   
 ## **Entrega 3**
 
