@@ -12,7 +12,7 @@
   
 ## **Entrega 3**
 
- - [Arquitectura de la aplicación en la nube](./Entrega-3-‐-escalabilidad-en-la-capa-web)
- - [Análisis de Capacidad](./Análisis-de-Capacidad-‐-Entrega-III)
+ - [Escalabilidad en la capa web](./Entrega-3-‐-escalabilidad-en-la-capa-web)
+ - [Análisis de Capacidad III](./Análisis-de-Capacidad-‐-Entrega-III)
 
 ## **Entrega 4**
