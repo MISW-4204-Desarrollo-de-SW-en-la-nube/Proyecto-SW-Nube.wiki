@@ -5,7 +5,7 @@ La siguiente página tiene como objetivo explicar la implementación de una apli
 
 ## 1. Video Explicativo del despliegue en GCP
  
- 
+ [Enlace al video explicativo](https://youtu.be/kiyxgV0O35A)
 
 ## Instalar la infra
 
