@@ -113,10 +113,9 @@ La siguiente tabla genera el link de los resultados obtenidos de acuerdo a la pr
 | Escenario_2_T25_R15              | Bath                              | 5                             | [`Resultado`](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/tree/main/jmeter/jmeter_scripts/scenario_2_r5/iteration_3_threads_25_rampup_15/results/results.csv)
 | Escenario_2_T25_R10             | Bath                              | 5                             | [`Resultado`](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/tree/main/jmeter/jmeter_scripts/scenario_2_r5/iteration_4_threads_25_rampup_10/results/results.csv)
 | Escenario_2_T25_R5              | Bath                              | 5                             | [`Resultado`](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/tree/main/jmeter/jmeter_scripts/scenario_2_r5/iteration_5_threads_25_rampup_5/results/results.csv)
-## Video explicativo de la 
-[Video explicativo pruebas jMeter](https://www.youtube.com/watch?v=fYdrkSe0guU)                        
- 
-## Video explicativo ejecución de Pruebas JMETER
+
+                   
+  
 
  
 
