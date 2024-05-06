@@ -87,3 +87,7 @@ Y de los logs registrados de cada una de las instancias
 Se hace la actualización de la infra de acuerdo a las nuevas necesidades de escalamiento en la capa web, se describe en el siguiente pdf:
 
 
+[E3-Arquitectura de la aplicación.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15215989/E3-Arquitectura.de.la.aplicacion.pdf)
+
+
+
