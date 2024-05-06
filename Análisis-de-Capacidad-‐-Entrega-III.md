@@ -115,11 +115,12 @@ La siguiente tabla genera el link de los resultados obtenidos de acuerdo a la pr
 | Escenario_2_T25_R5              | Bath                              | 5                             | [`Resultado`](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/tree/main/jmeter/jmeter_scripts/scenario_2_r5/iteration_5_threads_25_rampup_5/results/results.csv)
 
                    
-  
-
  
 
 ## Análisis de Capacidad - Pruebas realizadas con JMeter
 
 Este documento contiene la estrategia y desarrollo de las pruebas planteadas sobre la nube de GCP.
+
+
+[E3-Análisis de capacidad.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15217134/E3-Analisis.de.capacidad.pdf)
 
