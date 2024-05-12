@@ -41,44 +41,35 @@ sh delete.sh
 
 ## Configuración
 
-En el video se indica el proceso de despliegue realizado para la entrega 3 y sus mejoras de acuerdo a las mejoras de la capa web por medio de un balanceador de carga y un proceso de escalamiento horizontal, así mismo se implementó el registro de logs de cada uno de los servers desplegados para hacer el monitoreo de los mismos, además de construir un Dashboard para la supervisión de utilización de los recursos implementados.
-
-Se hace el cambio de un servidor `NFS` a el uso del servicio de `cloud Storage` para el almacenamiento de los videos procesados y sin procesar.
-
-![bucket](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/f5fcbe77-d89a-4c04-aeb4-00feed2eb132)
+En el video se indica el proceso de despliegue realizado para la entrega 4 y sus mejoras de acuerdo a las mejoras de la capa web por medio de un balanceador de carga y un proceso de escalamiento horizontal, así mismo se implementó el registro de logs de cada uno de los servers desplegados para hacer el monitoreo de los mismos, además de construir un Dashboard para la supervisión de utilización de los recursos implementados.
 
 
-
-A continuación se evidencia la implementación de instancias, tanto del proceso Batch, como las instancias de grupo desplegadas por medio de la política de auto-escalamiento (min 1, max 3)
-
-![instancias](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/61dd41ea-9af9-498e-afb2-e50603fe7475)
-
- > En la anterior imagen, se videncia el momento en el que la utilización de recursos supera el umbral de 75% de uso de CPU, por lo que el sistema despliega el máximo  permitido, de acuerdo a que el uso de estos servidores esta bajo carga de estrés 
-
-La siguiente imagen corresponde a la definición del balanceador de carga global, en el que expone la ip por la que nos conectamos a los servicios para consumir el api Rest.
-
-![balanceador](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/d891c55a-3e05-4cd1-9492-ac117439c153)
-
-Y las reglas definidas para el mismo desde el servicio back, con un validador de estado de salud asociado a las instancias de grupo y la definición del puerto expuesto para cada instancia. 
-
- > Importante: Definir el puerto de escucha del Back y el Front del balanceador de carga, dado que en esta es que se hacen las reglas de enrutamiento para distribuir las solicitudes. Además es necesario que las aplicaciones ejecutadas dentro de las instancias de grupo, corran sobre el mismo puerto expuesto por el back.
+Grupos de Instancias
+![instance-group](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/c7f690e4-e299-4ed1-9b49-f3f52349b4bf)
 
 
-![reglas balanceador](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/9e208974-639d-4fa6-8c69-34289f630391)
+Grupo de Instancias - capa Web
+![instance-groups](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/813fa151-3456-4dd7-901e-333f98b931cc)
 
-> Recuerde que es necesario agregar una regla de firewall para permitir las comprobaciones de estado de salud de las distintas instancias, si esto no es así, el balanceador no podrá conectarse con alguna de las instancias desplegadas aunque la aplicación se encuentre corriendo.
 
-Así mismo podemos ver el estado en el que se encuentra las instancias administradas por el balanceador y sus estados de salud de acuerdo a la política definida. 
+Grupo de Instancias - capa Worker
+![instance-group-batch](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/75cf6296-bf5e-4f97-8599-22f5366b872e)
 
-![escalamiento](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/1dd93019-7936-46c0-8f44-7fa915a70446)
 
-Se visualiza el monitoreo de cada uno de los recursos desplegados por medio de la construcción de un Dashboard. 
+Balanceador de Carga - capa web
 
-![metrics](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/1ef8637e-f8ad-4371-b5fc-6b66f6f3372b)
+![load-balancer](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/a571b054-1c95-412d-8ed3-fa79c2b20492)
 
-Y de los logs registrados de cada una de las instancias
 
-![loggin](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/2bb5a34c-7032-462e-8387-31bfc061bb76)
+Plantillas de instancias
+![templates](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/cdd79391-c815-4b41-ba55-f191698bd198)
+
+Registros de Consola
+![logging](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/28bfba4f-6481-40fb-8d82-bce01d30218d)
+
+
+Métricas Asociadas
+![METRICS](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/7caeecfd-0944-4c2d-a1ef-b047b75634ce)
 
 
 ---
