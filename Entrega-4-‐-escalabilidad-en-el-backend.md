@@ -4,10 +4,11 @@ La siguiente página tiene como objetivo explicar la implementación de una apli
 
 
 ## 1. Video Explicativo del despliegue en GCP
+  
  
-[Link al video](https://youtu.be/3ygRM1VZUO8)
-
-
+[Explicación de la implementación en GCP Y Pruebas de Estrés - Entrega 4](https://youtu.be/3ygRM1VZUO8)
+   
+[![](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/569c6026-f6be-4b74-9a64-944d03ffbfde)](https://youtu.be/3ygRM1VZUO8)
 
 
 ## Instalar la infra
