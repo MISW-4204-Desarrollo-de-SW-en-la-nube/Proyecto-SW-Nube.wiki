@@ -5,7 +5,7 @@ La siguiente página tiene como objetivo explicar la implementación de una apli
 
 ## 1. Video Explicativo del despliegue en GCP
  
-
+[Link al video](https://youtu.be/3ygRM1VZUO8)
 
 
 
