@@ -1,6 +1,6 @@
 ## Diseño e Implementación de una Aplicación web Escalable en nube Publica
 
-La siguiente página tiene como objetivo explicar la implementación de una aplicación web Escalable en la nube pública, que involucra la mejora de la anterior implementación sobre la misma nube de Google Cloud (GCP), se añade un sistema de escalamiento de instancias para la capa web  mediante la definición de políticas de uso, de acuerdo a la utilización de estos recursos (CPU), así mismo se añade un balanceador de carga global para solicitudes externas, de esta manera este último se encarga de la administración de los recursos a los cuales redirigir las solicitudes. se sigue haciendo uso de la Nube de AWS para la realización y ejecución de pruebas de carga por medio de JMeter, con los mismos escenarios planteados en la entregas pasadas. Así mismo se vuelve a realizar la verificación funcional para el despliegue de la solución en la nube y sus distintas características.
+La siguiente página tiene como objetivo explicar la implementación de una aplicación web Escalable en la capa backend, que involucra mejoras sobre las anteriores entregas, y estas consisten en: se añade ahora una política de escalamiento de instancias para la capa **batch**, y su vez, junto con el grupo de instancias de la capa web se añade múltiple disponibilidad al colocarlos en distintas zonas de disponibilidad dentro de una misma region, se añade el servicio de PUB/SUB para el servicio de mensajería para el procesamiento asincrónico de la conversión de videos. Así mismo, se sigue haciendo uso de la Nube de AWS para la ejecución de pruebas de carga por medio de JMeter, con los escenarios planteados en las entregas pasadas. Así mismo se vuelve a realizar la verificación funcional para el despliegue de la solución en la nube y sus distintas características.
 
 
 ## 1. Video Explicativo del despliegue en GCP
@@ -27,9 +27,13 @@ sudo curl -L -o delete.sh https://raw.githubusercontent.com/MISW-4204-Desarrollo
 
 Ejecute El archivo `create.sh` para desplegar la aplicación en GCP, y pase como parámetro la contraseña de la base de datos, esto puede tardar unos minutos.
 
+
+ > Es importante que habilite las apis de pub/sub de gclopud para poder crear temas y suscripciones  
+
 ```sh 
 sh create.sh <PASSWORD_DB>
 ```
+
 
 Para eliminar la infraestructura creada, ejecutar el script delete.sh. este no requiere argumentos.
 
@@ -45,7 +49,10 @@ sh delete.sh
 En el video se indica el proceso de despliegue realizado para la entrega 4 y sus mejoras de acuerdo a las mejoras de la capa web por medio de un balanceador de carga y un proceso de escalamiento horizontal, así mismo se implementó el registro de logs de cada uno de los servers desplegados para hacer el monitoreo de los mismos, además de construir un Dashboard para la supervisión de utilización de los recursos implementados.
 
 
-Grupos de Instancias
+ - Grupos de Instancias:
+
+Se declara el grupo de instancias que se asocia la política de escalamiento de 1 a 3, y de acuerdo a la utilización de la cpu, de un máximo 80% para la capa web y batch
+
 ![instance-group](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/c7f690e4-e299-4ed1-9b49-f3f52349b4bf)
 
 
@@ -57,19 +64,19 @@ Grupo de Instancias - capa Worker
 ![instance-group-batch](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/75cf6296-bf5e-4f97-8599-22f5366b872e)
 
 
-Balanceador de Carga - capa web
+Balanceador de Carga asociado a la capa web
 
 ![load-balancer](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/a571b054-1c95-412d-8ed3-fa79c2b20492)
 
 
-Plantillas de instancias
+Plantillas de instancias que se asocian al grupo de instancias para la capa web y batch
 ![templates](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/cdd79391-c815-4b41-ba55-f191698bd198)
 
-Registros de Consola
+Registros de Consola filtrado por instancias, en este caso vemos los logs devueltos por la ejecución de procesos en las dos instancias, y se mancan de acuerdo al origen del log
 ![logging](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/28bfba4f-6481-40fb-8d82-bce01d30218d)
 
 
-Métricas Asociadas
+Métricas Asociadas a la utilización de recursos, en la esquina superior izquierda corresponde a la utilización de cpu en el grupo de instancias de la capa batch, en la esquina superior derecha corresponde a la utilización de cpu en el grupo de instancias de la capa web, en la esquina inferior izquierda corresponde a la utilización de recursos en el balanceador, y en la esquina inferior derecha son los registros de logs.
 ![METRICS](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/assets/142164473/7caeecfd-0944-4c2d-a1ef-b047b75634ce)
 
 
