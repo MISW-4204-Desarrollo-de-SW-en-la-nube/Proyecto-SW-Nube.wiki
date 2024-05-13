@@ -86,6 +86,6 @@ Métricas Asociadas a la utilización de recursos, en la esquina superior izquie
 Se hace la actualización de la infra de acuerdo a las nuevas funcionalidad de comunicación pub/sub, además de agregar una política de escalamiento en la capa worker igual a la de la capa web, y las instancias de esta última se encuentran en múltiples zonas de disponibilidad
 
 
-[E4-Arquitectura.de.la.aplicacion.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15286888/E4-Arquitectura.de.la.aplicacion.pdf)
+[E4-Arquitectura de la aplicacion.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15286888/E4-Arquitectura.de.la.aplicacion.pdf)
 
 
