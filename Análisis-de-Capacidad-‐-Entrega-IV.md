@@ -123,3 +123,4 @@ La siguiente tabla genera el link de los resultados obtenidos de acuerdo a la pr
 
 Este documento contiene la estrategia y desarrollo de las pruebas planteadas sobre la nube de GCP.
 
+[E4-Análisis de capacidad.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15288839/E4-Analisis.de.capacidad.pdf)
