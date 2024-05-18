@@ -39,3 +39,8 @@
 
 ---
 ## Entrega 5
+
+ - [Despliegue en PaaS](./Entrega-5-‐-despliegue-en-paas)
+
+ - [Análisis de Capacidad V](./Análisis-de-Capacidad-‐-Entrega-V)
+
