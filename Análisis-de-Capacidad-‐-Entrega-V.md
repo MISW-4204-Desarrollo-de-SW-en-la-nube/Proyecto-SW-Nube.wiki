@@ -26,11 +26,11 @@ La ejecución de las pruebas en rampa se realizaron teniendo en cuenta los sigui
 
  - Componente Web
     - 5 Repeticiones por escenario: (25 ejecuciones)
-    - Escenario 1: xx ramp up - xx Threads / xx solicitudes por segundo aprox.
-    - Escenario 2: xx ramp up - xx Threads / xx solicitudes por segundo aprox.
-    - Escenario 3: xx ramp up - xx Threads / xx solicitudes por segundo aprox.
-    - Escenario 4: xx ramp up - xx Threads / xx solicitudes por segundo aprox.
-    - Escenario 5: xx ramp up - xx Threads / xx solicitudes por segundo aprox.
+    - Escenario 1: 25 ramp up - 2000 Threads / 80  solicitudes por segundo aprox.
+    - Escenario 2: 20 ramp up - 2000 Threads / 100 solicitudes por segundo aprox.
+    - Escenario 3: 15 ramp up - 2000 Threads / 133 solicitudes por segundo aprox.
+    - Escenario 4: 10 ramp up - 2000 Threads / 200 solicitudes por segundo aprox.
+    - Escenario 5: 5  ramp up - 2000 Threads / 400 solicitudes por segundo aprox.
 
  - Componente Batch
     - 5 Repeticiones por escenario: (25 ejecuciones)
