@@ -2,7 +2,7 @@
 
 
 ## 1. Video Explicativo del despliegue en GCP
-
+[Enlace al video explicativo](https://youtu.be/Nob--QEhgno)
 
 
 ---
