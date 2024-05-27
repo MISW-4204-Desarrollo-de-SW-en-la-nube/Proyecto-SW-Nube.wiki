@@ -85,5 +85,6 @@ Costos Asociados al uso de recursos de esta entrega
 ## 2. Arquitectura de la aplicación
 
 Se hace la actualización de la infra de acuerdo a las migración de la aplicación web a una plataforma como servicio en Cloud Run.
+
 [E5-Arquitectura de la aplicacion.pdf](https://github.com/MISW-4204-Desarrollo-de-SW-en-la-nube/Proyecto-SW-Nube/files/15450550/E5-Arquitectura.de.la.aplicacion.pdf)
 
